@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+dist/
+.cache/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.log
+
+# Data
+datasets/
+*.tif
+*.tiff
+*.las
+*.laz
+*.shp
+*.shx
+*.dbf
+*.geojson
+data/
+runs/
+outputs/
+
+# ML Models
+*.pth
+*.pt
+*.onnx
+*.pb
+weights/
+checkpoints/
+
+# Database
+*.db
+*.sqlite
+
+# Airflow
+logs/
+airflow.cfg
+airflow.db
+
+# Temporary
+tmp/
+temp/
+*.tmp
+
+# Coverage
+.coverage
+htmlcov/
+*.cover
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Build artifacts
+*.whl
